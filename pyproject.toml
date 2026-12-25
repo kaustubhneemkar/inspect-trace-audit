@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inspect-trace-audit"
+version = "0.1.0"
+description = "Audit refusal and override signals in Inspect evaluations."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["inspect-ai>=0.3.298"]
+
+[project.entry-points.inspect_ai]
+inspect_trace_audit = "inspect_trace_audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
